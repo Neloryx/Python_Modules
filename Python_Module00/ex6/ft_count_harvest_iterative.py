@@ -5,10 +5,10 @@
 #                                                      :::      ::::::::    #
 #  ft_count_harvest_iterative.py                     :+:      :+:    :+:    #
 #                                                  +:+ +:+         +:+      #
-#  By: thdeglos <thdeglos@student.42.fr>         +#+  +:+       +#+         #
+#  By: thdeglos <thdeglos@student.42lehavre.fr>  +#+  +:+       +#+         #
 #                                              +#+#+#+#+#+   +#+            #
 #  Created: 2026/11/25 11:52:20 by thdeglos        #+#    #+#               #
-#  Updated: 2026/11/25 11:52:47 by thdeglos        ###   ########.fr        #
+#  Updated: 2026/12/27 23:17:29 by thdeglos        ###   ########.fr        #
 #                                                                           #
 # ************************************************************************* #
 

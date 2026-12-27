@@ -5,10 +5,10 @@
 #                                                      :::      ::::::::    #
 #  ft_garden_name.py                                 :+:      :+:    :+:    #
 #                                                  +:+ +:+         +:+      #
-#  By: thdeglos <thdeglos@student.42.fr>         +#+  +:+       +#+         #
+#  By: thdeglos <thdeglos@student.42lehavre.fr>  +#+  +:+       +#+         #
 #                                              +#+#+#+#+#+   +#+            #
 #  Created: 2026/11/25 11:51:17 by thdeglos        #+#    #+#               #
-#  Updated: 2026/11/25 11:51:23 by thdeglos        ###   ########.fr        #
+#  Updated: 2026/12/27 23:14:45 by thdeglos        ###   ########.fr        #
 #                                                                           #
 # ************************************************************************* #
 

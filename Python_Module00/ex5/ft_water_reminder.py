@@ -5,10 +5,10 @@
 #                                                      :::      ::::::::    #
 #  ft_water_reminder.py                              :+:      :+:    :+:    #
 #                                                  +:+ +:+         +:+      #
-#  By: thdeglos <thdeglos@student.42.fr>         +#+  +:+       +#+         #
+#  By: thdeglos <thdeglos@student.42lehavre.fr>  +#+  +:+       +#+         #
 #                                              +#+#+#+#+#+   +#+            #
 #  Created: 2026/11/25 11:52:11 by thdeglos        #+#    #+#               #
-#  Updated: 2026/11/25 11:52:17 by thdeglos        ###   ########.fr        #
+#  Updated: 2026/12/27 23:17:28 by thdeglos        ###   ########.fr        #
 #                                                                           #
 # ************************************************************************* #
 

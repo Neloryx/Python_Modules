@@ -5,10 +5,10 @@
 #                                                      :::      ::::::::    #
 #  ft_plot_area.py                                   :+:      :+:    :+:    #
 #                                                  +:+ +:+         +:+      #
-#  By: thdeglos <thdeglos@student.42.fr>         +#+  +:+       +#+         #
+#  By: thdeglos <thdeglos@student.42lehavre.fr>  +#+  +:+       +#+         #
 #                                              +#+#+#+#+#+   +#+            #
 #  Created: 2026/11/25 11:51:26 by thdeglos        #+#    #+#               #
-#  Updated: 2026/11/25 11:51:33 by thdeglos        ###   ########.fr        #
+#  Updated: 2026/12/27 23:14:50 by thdeglos        ###   ########.fr        #
 #                                                                           #
 # ************************************************************************* #
 

@@ -5,10 +5,10 @@
 #                                                      :::      ::::::::    #
 #  ft_harvest_total.py                               :+:      :+:    :+:    #
 #                                                  +:+ +:+         +:+      #
-#  By: thdeglos <thdeglos@student.42.fr>         +#+  +:+       +#+         #
+#  By: thdeglos <thdeglos@student.42lehavre.fr>  +#+  +:+       +#+         #
 #                                              +#+#+#+#+#+   +#+            #
 #  Created: 2026/11/25 11:51:38 by thdeglos        #+#    #+#               #
-#  Updated: 2026/11/25 11:51:46 by thdeglos        ###   ########.fr        #
+#  Updated: 2026/12/27 23:17:25 by thdeglos        ###   ########.fr        #
 #                                                                           #
 # ************************************************************************* #
 

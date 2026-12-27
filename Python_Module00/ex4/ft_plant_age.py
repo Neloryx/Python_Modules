@@ -5,10 +5,10 @@
 #                                                      :::      ::::::::    #
 #  ft_plant_age.py                                   :+:      :+:    :+:    #
 #                                                  +:+ +:+         +:+      #
-#  By: thdeglos <thdeglos@student.42.fr>         +#+  +:+       +#+         #
+#  By: thdeglos <thdeglos@student.42lehavre.fr>  +#+  +:+       +#+         #
 #                                              +#+#+#+#+#+   +#+            #
 #  Created: 2026/11/25 11:51:49 by thdeglos        #+#    #+#               #
-#  Updated: 2026/11/25 11:51:58 by thdeglos        ###   ########.fr        #
+#  Updated: 2026/12/27 23:17:26 by thdeglos        ###   ########.fr        #
 #                                                                           #
 # ************************************************************************* #
 

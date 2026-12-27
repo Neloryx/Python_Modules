@@ -111,4 +111,4 @@ mypy ex7/ft_seed_inventory.py
 
 ### Use of AI
 
-AI (Claude, by Anthropic) was used to help redacting this README.
+AI (Claude, by Anthropic) was used to help write this README.
