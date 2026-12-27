@@ -1,0 +1,24 @@
+# ************************************************************************* #
+#                                                                           #
+#                                                      :::      ::::::::    #
+#  potions.py                                        :+:      :+:    :+:    #
+#                                                  +:+ +:+         +:+      #
+#  By: thdeglos <thdeglos@student.42lehavre.fr>  +#+  +:+       +#+         #
+#                                              +#+#+#+#+#+   +#+            #
+#  Created: 2026/12/11 11:16:11 by thdeglos        #+#    #+#               #
+#  Updated: 2026/12/27 23:34:47 by thdeglos        ###   ########.fr        #
+#                                                                           #
+# ************************************************************************* #
+
+from elements import create_fire, create_water
+from .elements import create_earth, create_air
+
+
+def healing_potion() -> str:
+    return (f"Healing potion brewed with '{create_earth()}' "
+            f"and '{create_air()}'")
+
+
+def strength_potion() -> str:
+    return (f"Strength potion brewed with '{create_fire()}' "
+            f"and '{create_water()}'")
